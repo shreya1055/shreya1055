@@ -2,8 +2,8 @@
 
 ## 👋 Sharing My Journey Toward Becoming a Software Engineer
 
-🎓 **University of Toronto Student, Bachelor of Computer Science**  
-📍 Toronto, ON, Canada  
+🎓 **University of Toronto Student, Bachelor of Science**
+- Major: Computer Science, Minors: (1) Business, (2) Mathematics
 
 💻 **Currently Working On:**  
 - Software Engineer Intern at Keum AI
